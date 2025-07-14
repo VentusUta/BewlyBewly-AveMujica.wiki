@@ -2,13 +2,13 @@
 
 您需要确保以下字体在您的电脑中已安装：
 
-- [霞鹜文楷](https://github.com/lxgw/LxgwWenKai)
+- [霞鹜文楷 GB](https://github.com/lxgw/LxgwWenkaiGB/releases/latest)
   - 此字体拥有 Light、Regular、Medium 三个字重版本，请全部安装。
-- [霞鹜臻楷](https://github.com/lxgw/LxgwZhenKai)
+- [霞鹜臻楷 GB](https://github.com/lxgw/LxgwZhenKai/releases/latest)
 
 请务必**完整安装**以上两个字体，否则字体粗细可能显得突兀。
 
-请勿安装 Mono（等宽）或 GB（国标）版本，它们和下面的代码不匹配。
+请勿安装 Mono（等宽）版本，它们和下面的代码不匹配。
 
 ## 进行设置
 
@@ -18,25 +18,25 @@
 @font-face {
     font-family: "WenKaiZhenKai";
     font-weight: 300;
-    src: local("LXGW WenKai Light");
+    src: local("LXGW WenKai GB Light");
 }
 
 @font-face {
     font-family: "WenKaiZhenKai";
     font-weight: 400;
-    src: local("LXGW WenKai");
+    src: local("LXGW WenKai GB");
 }
 
 @font-face {
     font-family: "WenKaiZhenKai";
     font-weight: 500;
-    src: local("LXGW WenKai Medium");
+    src: local("LXGW WenKai GB Medium");
 }
 
 @font-face {
     font-family: "WenKaiZhenKai";
     font-weight: 600;
-    src: local("LXGW ZhenKai");
+    src: local("LXGW ZhenKai GB");
 }
 ```
 
