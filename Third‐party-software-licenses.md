@@ -1,8 +1,8 @@
 ## [BewlyBewly/BewlyBewly](https://github.com/BewlyBewly/BewlyBewly/)
 
-本项目主要基于该项目的代码。
+This project is primarily based on the code from this project.
 
-根據MIT許可證要求，该项目的许可证原文如下：
+The original license text:
 
 ```txt
 MIT License
@@ -30,9 +30,9 @@ SOFTWARE.
 
 ## [keleus/BewlyCat](https://github.com/keleus/BewlyCat/)
 
-本项目使用了数个该项目的commit。
+This project uses several commits from this project.
 
-根據MIT許可證要求，该项目的许可证原文如下：
+The original license text:
 
 ```txt
 MIT License
@@ -61,9 +61,9 @@ SOFTWARE.
 
 ## [去他妈的大会员彩色弹幕](https://greasyfork.org/en/scripts/467808-%E5%8E%BB%E4%BB%96%E5%A6%88%E7%9A%84%E5%A4%A7%E4%BC%9A%E5%91%98%E5%BD%A9%E8%89%B2%E5%BC%B9%E5%B9%95)
 
-本项目使用了经修改的该项目代码。
+This project uses a modified version of the original code.
 
-根據MIT許可證要求，该项目的许可证原文如下：
+The original license text:
 
 ```txt
 Copyright (c) <year> <copyright holders>
