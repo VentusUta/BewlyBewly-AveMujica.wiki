@@ -1,5 +1,7 @@
 [BewlyBewly! Ave Mujica](https://github.com/VentusUta/BewlyBewly-AveMujica) (BBAM) uses code from several other projects, and we would like to express our gratitude to them.
 
+Please check files which have 'LICENSE-' prefix in the repo to get original licenses text.
+
 ---
 
 * [BewlyBewly/BewlyBewly](https://github.com/BewlyBewly/BewlyBewly/)
