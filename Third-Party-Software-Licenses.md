@@ -8,7 +8,7 @@ Please check files which have 'LICENSE-' prefix in the repo to get original lice
   * BBAM is primarily based on the code from this project
 * [keleus/BewlyCat](https://github.com/keleus/BewlyCat/)
   * BBAM uses several commits from this project
-  * We don't use this project's code after commit `9cfe3f356b4210118bc4fb58dbc2a66861643e12`, so the license in our repo keeps MIT
+  * We don't use this project's code after commit `6b31a0310fa4cf20364353040c43643e9703ee8d`, so the license in our repo keeps MIT
 * [去他妈的大会员彩色弹幕](https://greasyfork.org/en/scripts/467808-%E5%8E%BB%E4%BB%96%E5%A6%88%E7%9A%84%E5%A4%A7%E4%BC%9A%E5%91%98%E5%BD%A9%E8%89%B2%E5%BC%B9%E5%B9%95)
   * BBAM uses a modified version of the original code
   * This project claims to use the MIT license, but doesn't provide the license text
