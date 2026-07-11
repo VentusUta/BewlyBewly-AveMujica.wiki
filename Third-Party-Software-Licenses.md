@@ -2,7 +2,7 @@
 
 Please check files which have 'LICENSE-' prefix in the repo to get original licenses text.
 
----
+## Projects
 
 * [BewlyBewly/BewlyBewly](https://github.com/BewlyBewly/BewlyBewly/)
   * BBAM is primarily based on the code from this project
@@ -14,3 +14,12 @@ Please check files which have 'LICENSE-' prefix in the repo to get original lice
   * This project claims to use the MIT license, but doesn't provide the license text
 * [Aira-Sakuranomiya/bilibili-Legacy-Player-Loading-Screen](https://github.com/Aira-Sakuranomiya/bilibili-Legacy-Player-Loading-Screen)
   * BBAM uses a modified version of the original code
+
+## Fonts
+
+* Roboto
+  * Apache License 2.0
+* [Shanggu Sans](https://github.com/GuiWonder/Shanggu)
+  * SIL OFL 1.1
+* [Frex Sans GB](https://github.com/maoken-fonts/frex-sans)
+  * SIL OFL 1.1
